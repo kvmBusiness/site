@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | KVM Business</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { color: #1f2937; line-height: 1.6; background-color: #f8fafc; }
+    header { background: #0f172a; color: #fff; padding: 1.2rem 5%; display: flex; justify-content: space-between; align-items: center; }
+    header .logo { font-size: 1.4rem; font-weight: 700; letter-spacing: 0.5px; }
+    nav a { color: #e2e8f0; text-decoration: none; margin-left: 1.5rem; font-weight: 500; }
+    nav a:hover { color: #38bdf8; }
+    .container { max-width: 900px; margin: 3.5rem auto; padding: 0 5%; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem; }
+    .info h1 { font-size: 2rem; color: #0f172a; margin-bottom: 1rem; }
+    .info p { margin-bottom: 1.5rem; color: #4b5563; }
+    .detail { margin-bottom: 1rem; }
+    .detail strong { display: block; color: #0f172a; }
+    form { background: #fff; padding: 2rem; border-radius: 8px; border: 1px solid #e5e7eb; }
+    label { display: block; font-weight: 600; margin-bottom: 0.4rem; font-size: 0.9rem; }
+    input, textarea { width: 100%; padding: 0.75rem; margin-bottom: 1.2rem; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 1rem; }
+    button { width: 100%; background: #2563eb; color: #fff; border: none; padding: 0.9rem; border-radius: 6px; font-size: 1rem; font-weight: 600; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 2rem 5%; margin-top: 4rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">KVM BUSINESS</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="info">
+      <h1>Get in Touch</h1>
+      <p>Have a question or want to learn more about how KVM Business can help you? Send us a message and we’ll get back to you shortly.</p>
+      <div class="detail">
+        <strong>Email</strong>
+        <span>info@kvmbusiness.com</span>
+      </div>
+      <div class="detail">
+        <strong>Business Hours</strong>
+        <span>Monday – Friday: 9:00 AM – 5:00 PM</span>
+      </div>
+    </div>
+
+    <!-- Replace "mailto:info@kvmbusiness.com" or connect a free form handler like Formspree -->
+    <form action="mailto:info@kvmbusiness.com" method="post" enctype="text/plain">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="Name" placeholder="Your name" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="Email" placeholder="you@example.com" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="Message" rows="5" placeholder="How can we help you?" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <footer>
+    &copy; 2026 KVM Business (kvmbusiness.com). All rights reserved.
+  </footer>
+
+</body>
+</html>

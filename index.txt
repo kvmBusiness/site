@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KVM Business | Home</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { color: #1f2937; line-height: 1.6; background-color: #ffffff; }
+    header { background: #0f172a; color: #fff; padding: 1.2rem 5%; display: flex; justify-content: space-between; align-items: center; }
+    header .logo { font-size: 1.4rem; font-weight: 700; letter-spacing: 0.5px; }
+    nav a { color: #e2e8f0; text-decoration: none; margin-left: 1.5rem; font-weight: 500; }
+    nav a:hover { color: #38bdf8; }
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fff; padding: 5rem 5%; text-align: center; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; max-width: 750px; margin-inline: auto; }
+    .hero p { font-size: 1.15rem; color: #cbd5e1; max-width: 620px; margin: 0 auto 2rem; }
+    .btn { display: inline-block; background: #2563eb; color: #fff; padding: 0.85rem 1.8rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
+    .btn:hover { background: #1d4ed8; }
+    .section { padding: 4rem 5%; max-width: 1100px; margin: auto; }
+    .section h2 { text-align: center; font-size: 1.9rem; margin-bottom: 2.5rem; color: #0f172a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .card { border: 1px solid #e5e7eb; border-radius: 8px; padding: 2rem; background: #f8fafc; }
+    .card h3 { margin-bottom: 0.75rem; color: #1e3a8a; }
+    footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 2rem 5%; margin-top: 3rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">KVM BUSINESS</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Smart Solutions Built for Your Business Growth</h1>
+    <p>KVM Business delivers reliable expertise, clear strategy, and dedicated execution to help your company thrive.</p>
+    <a href="contact.html" class="btn">Contact Us Today</a>
+  </section>
+
+  <section class="section">
+    <h2>What We Do</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Strategic Consulting</h3>
+        <p>Tailored insights and actionable plans designed to solve complex challenges and unlock sustainable growth.</p>
+      </div>
+      <div class="card">
+        <h3>Business Solutions</h3>
+        <p>Streamlined processes and dependable execution that keep your operations running at peak efficiency.</p>
+      </div>
+      <div class="card">
+        <h3>Client-First Partnership</h3>
+        <p>Transparent communication and hands-on support built around your specific goals and timeline.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 KVM Business (kvmbusiness.com). All rights reserved.
+  </footer>
+
+</body>
+</html>
